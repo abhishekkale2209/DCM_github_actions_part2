@@ -7,7 +7,7 @@ CREATE USER IF NOT EXISTS SVC_EMP_DCM_PROD
   WORKLOAD_IDENTITY = (
     TYPE = OIDC
     ISSUER = 'https://token.actions.githubusercontent.com'
-    SUBJECT = 'repo:abhishekkale2209@239715443/DCM_github_actions_part2@1481492102:environment:DCM_PROD' -- replace with your github_user_name/repo
+    SUBJECT = 'repo:abhishekkale2209/DCM_github_actions_part2:environment:DCM_PROD' -- replace with your github_user_name/repo
   );
 
 -- DCM deployment
